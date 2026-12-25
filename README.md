@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/or-in-3cnf. This repository is kept as a read-only archive.
+
 # How many auxiliary variables does a 3-CNF need to express a long disjunction?
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
